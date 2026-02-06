@@ -1,0 +1,20 @@
+# Mulai
+
+# Input
+umur = int(input("Masukkan umur: "))
+
+# Proses & Output
+if umur <= 10:
+    kategori = "Anak-anak"
+elif umur <= 18:
+    kategori = "Remaja"
+elif umur <= 35:
+    kategori = "Dewasa"
+elif umur <= 65:
+    kategori = "Parubaya"
+else:
+    kategori = "Tua"
+
+print("Kategori umur:", kategori)
+
+# Selesai
